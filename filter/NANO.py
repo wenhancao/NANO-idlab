@@ -10,7 +10,7 @@ from filterpy.kalman import unscented_transform as UT
 from scipy.optimize import minimize
 
 from .utils import (cal_mean, is_positive_semidefinite,
-                    kl_divergence)]
+                    kl_divergence)
 
 class NANO:
     threshold: float = 1e-4
