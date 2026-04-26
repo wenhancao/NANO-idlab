@@ -1,0 +1,24 @@
+# @package _global_
+#
+# Copy this file to another file under configs/experiment/, then run:
+# python run_experiment.py experiment=your_config_name
+# python run_experiment.py experiment=your_folder/your_config_name
+
+experiment:
+  model_name: Localization
+  filter_name: EKF
+  random_seed: 42
+  N_exp: 50
+  steps: 200
+  result_dir: null
+
+initial:
+  x_hat0: [0.0, 0.0, 0.0]
+
+filter: {}
+
+control:
+  mode: expressions
+  expressions:
+    - "5 * sin(2 * pi * t * 0.05 / 2)"
+    - "3 * sin(2 * pi * t * 0.05 / 2)"

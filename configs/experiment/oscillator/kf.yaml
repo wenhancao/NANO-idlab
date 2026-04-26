@@ -1,0 +1,17 @@
+# @package _global_
+
+experiment:
+  model_name: Oscillator
+  filter_name: KF
+  random_seed: 42
+  N_exp: 50
+  steps: 200
+  result_dir: null
+
+initial:
+  x_hat0: [2.0, -4.5]
+
+filter: {}
+
+control:
+  mode: none

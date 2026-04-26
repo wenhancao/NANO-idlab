@@ -1,0 +1,21 @@
+# @package _global_
+
+experiment:
+  model_name: GrowthModel
+  filter_name: NANO
+  random_seed: 42
+  N_exp: 50
+  steps: 1000
+  result_dir: null
+
+initial:
+  x_hat0: [5.0, 5.0, 5.0]
+
+filter:
+  n_iterations: 1
+  lr: 0.1
+  init_type: prior
+
+control:
+  mode: expressions
+  expression: "8 * cos(t / 50)"
